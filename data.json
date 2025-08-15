@@ -1,0 +1,35 @@
+[
+    {
+        "city": "Paris",
+        "country": "France",
+        "start_date": "2025-08-10",
+        "end_date": "2025-08-15",
+        "budget": 1200,
+        "activities": [
+            "Eiffel Tower",
+            "Louvre Museum"
+        ]
+    },
+    {
+        "city": "Tokyo",
+        "country": "Japan",
+        "start_date": "2025-09-01",
+        "end_date": "2025-09-07",
+        "budget": 1800,
+        "activities": [
+            "Shinjuku",
+            "Mount Fuji Tour"
+        ]
+    },
+    {
+        "city": "London",
+        "country": "UK",
+        "start_date": "2025-10-01",
+        "end_date": "2025-10-08",
+        "budget": 1400.0,
+        "activities": [
+            "The Tower Bridge",
+            "Borough Market"
+        ]
+    }
+]
